@@ -1,0 +1,126 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Noto Sans KR", sans-serif;
+  background-color: #F9F5F1;
+}
+
+/* -----------------------------
+   RightPanel 내부 탭
+----------------------------- */
+.tab-buttons {
+  display: flex;
+  width: 90%;
+  max-width: 380px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0 auto 1rem auto;
+}
+
+.tab-buttons button {
+  flex: 1;
+  padding: 0.7rem 0;
+  background: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+  font-size: 0.95rem;
+}
+
+.tab-buttons button:hover {
+  background: #f2f2f2;
+}
+
+.tab-buttons button.active {
+  background: #AA5796;
+  color: white;
+  font-weight: 600;
+}
+
+/* -----------------------------
+   TODO LIST
+----------------------------- */
+.todo-section {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.todolist-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.todolist-input-row input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.todolist-input-row button {
+  background-color: #AA5796;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+}
+
+.todo-section ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.todo-section li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* -----------------------------
+   DIARY
+----------------------------- */
+.diary-container {
+  max-width: 380px;
+}
+
+.diary-container textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.mood-select-container {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.mood-select-container button {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.mood-select-container button.selected {
+  border-color: #AA5796;
+  background: #F3E7F1;
+}

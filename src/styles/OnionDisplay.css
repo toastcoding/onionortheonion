@@ -1,0 +1,25 @@
+.onion-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* 🔒 Lottie 감옥 */
+.onion-lottie-box {
+  width: 180px;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;   /* ★ 예전 UI의 비밀 */
+}
+
+.onion-lottie-box {
+  transition: transform 0.25s ease;
+}
+
+.onion-lottie-box:hover {
+  transform: scale(1.03);
+}
+

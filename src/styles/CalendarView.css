@@ -1,0 +1,147 @@
+.calendar-root {
+  width: 100%;
+}
+
+.calendar-header {
+  margin-top: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.cal-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.cal-nav[aria-label="prev month"] {
+  left: 0;
+}
+.cal-nav[aria-label="next month"] {
+  right: 0;
+}
+
+.calendar-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cal-today {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cal-ym {
+  font-weight: 700;
+  font-size: 18px;
+  color: #444;
+}
+
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: 700;
+  color: #4a4a4a;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.calendar-cell {
+  height: 64px;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid #efede9;
+  background: #ffffff;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative; /* diary badge positioning */
+}
+
+.calendar-cell.prev,
+.calendar-cell.next {
+  background: #f4f1ee;
+  color: #b3aaa4;
+}
+
+.calendar-cell.selected {
+  background: #8d4f73;
+  color: #fff;
+  border: 1px solid #e0dcd8;
+}
+
+.calendar-cell.locked {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.calendar-day {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.calendar-dots {
+  margin-top: 6px;
+  display: flex;
+  justify-content: center; /* 점 중앙정렬 */
+  align-items: center;
+  gap: 4px;
+  flex-wrap: nowrap;
+  position: relative;
+  min-height: 12px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.dot.done {
+  background: #92d050; /* 완료 */
+}
+
+.dot.todo {
+  background: #d7c7d2; /* 미완료: 톤다운(보라 톤과 어울리게) */
+}
+
+.dot-more {
+  font-size: 11px;
+  color: #fae9f6;
+  margin-left: 2px;
+  font-weight: 700;
+}
+
+.diary-badge {
+  position: absolute;
+  right: 6px;
+  bottom: -25px;
+  font-size: 14px;
+  opacity: 0.85;
+  user-select: none;
+}

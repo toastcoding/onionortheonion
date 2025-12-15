@@ -1,0 +1,182 @@
+/* -------------------------------------------------------
+   RIGHT PANEL 전체 레이아웃
+------------------------------------------------------- */
+/* ▣ RightPanel 전체 */
+.right-panel-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  max-width: 380px; /* 고정된 최대 너비 */
+}
+
+/* -------------------------------------------------------
+   탭 버튼 영역
+------------------------------------------------------- */
+/* ▣ 탭 버튼 그룹 */
+.tab-buttons {
+  display: flex;
+  width: 99.5%;
+  border: 1px solid #ccc;
+  border-radius: 8px 8px 0 0;  /* 상단 둥글게 */
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+/* ▣ 탭 버튼 기본 */
+.tab-buttons button {
+  flex: 1;
+  background: #fff;
+  border: none;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-right: 1px solid #ccc;
+}
+
+/* 마지막 버튼 오른쪽 선 제거 */
+.tab-buttons button:last-child {
+  border-right: none;
+}
+
+/* ▣ 활성 탭 */
+.tab-buttons button.active {
+  background: #a5668b; /* 테마 색상 */
+  color: white;
+}
+
+/* -------------------------------------------------------
+   패널 콘텐츠 영역
+------------------------------------------------------- */
+/* ▣ 탭 콘텐츠 */
+.rightpanel-content {
+  width: 100%;
+  max-height: calc(100vh - 110px);
+  flex: 1; /* 높이 유지를 위해 flex: 1 유지 */
+  background: #fff;
+  border: 1px solid #ccc;
+  border-top: none;
+  border-radius: 0 0 8px 8px;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto; /* 내용이 넘칠 때 스크롤 */
+}
+
+/* -------------------------------------------------------
+   DIARY 컴포넌트 스타일 (1x4 일렬 배치 및 크기 축소)
+------------------------------------------------------- */
+.diary-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0; 
+  overflow-y: auto;
+  max-height: calc(100vh-200px);
+}
+
+/* 날짜 선택 */
+.diary-date-select {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.diary-date-select label {
+    font-weight: 600;
+    color: #333;
+}
+.diary-date-select input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ▣ 기분 선택 컨테이너 (1x4 그리드, 즉 한 줄에 4개) */
+.mood-select-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* ★ 수정: 4개 아이콘이 한 줄에 */
+  gap: 8px; /* 간격 축소 */
+  margin-bottom: 20px;
+}
+
+/* ▣ 기분 버튼 (아이콘 깨짐 해결 및 높이 축소) */
+.mood-button {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  padding: 5px; /* 패딩 축소 */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 80px; /* ★ 수정: 버튼 높이 축소 (이전 120px) */
+}
+
+/* ▣ SVG 아이콘 스타일 (크기 반으로 축소) */
+.mood-button svg {
+  width: 35px; /* ★ 수정: 가로 70px -> 35px로 축소 */
+  height: 35px; /* ★ 수정: 세로 70px -> 35px로 축소 */
+  margin-bottom: 3px; /* 간격 축소 */
+}
+
+/* ▣ 텍스트 라벨 */
+.mood-button span {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.8rem; /* 텍스트 크기 축소 */
+}
+
+/* 선택된 기분 버튼 */
+.mood-button.selected {
+  border: 3px solid #a5668b; /* 테마 색상 */
+  background: #fdf5f9; /* 연한 배경색 */
+}
+
+/* 일기 폼 */
+.diary-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* 일기 텍스트 영역 */
+.diary-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  min-height: 150px;
+  resize: vertical;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 15px; 
+}
+
+/* 버튼 그룹 */
+.diary-buttons {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 10px;
+}
+
+.diary-buttons button {
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.diary-buttons .cancel-button {
+    background: white;
+    border: 1px solid #ccc;
+    color: #333;
+}
+
+.diary-buttons .save-button {
+    background: #a5668b; 
+    border: none;
+    color: white;
+}

@@ -1,0 +1,134 @@
+/* Auth.css */
+
+/* 전체 배경 (베이지색) */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #F9F5F1;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* 흰색 카드 박스 */
+.auth-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px; /* 둥근 모서리 */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* 부드러운 그림자 */
+  width: 100%;
+  max-width: 400px; /* 너무 넓어지지 않게 제한 */
+  text-align: center;
+}
+
+/* 제목 스타일 */
+.auth-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* 폼 입력 그룹 */
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+/* 입력창 스타일 */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box; /* 패딩 포함 크기 계산 */
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  border-color: #5d9cec;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563EB;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #1d4ed8;
+}
+
+.auth-footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.auth-link {
+  color: #2563EB;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+
+.onion-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.onion-desc {
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.btn-choice-login {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background-color: #A5668B;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.btn-choice-register {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background-color: #92D050;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}

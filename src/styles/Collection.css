@@ -1,0 +1,143 @@
+.collection-page {
+  min-height: 100vh;
+  background-color: #F9F5F1;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.collection-container {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.back-button {
+  padding: 10px 20px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 30px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-button:hover {
+  background-color: #f0f0f0;
+}
+
+.content-box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.header-section {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.header-section h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #333;
+}
+
+.header-section p {
+  margin-top: 10px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.character-card {
+  position: relative;
+  background-color: #fff;
+  border: 2px solid #eee;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.character-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  border-color: #AA5796;
+}
+
+.character-card.locked {
+  background-color: #f9f9f9;
+  border-color: #eee;
+  opacity: 0.6;
+  filter: grayscale(100%);
+  cursor: default;
+}
+
+.character-card.locked:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: #eee;
+}
+
+.lock-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.2rem;
+}
+
+.image-box {
+  width: 100%;
+  height: 180px; 
+  border-radius: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.lottie-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.locked-mark {
+  font-size: 4rem;
+  color: #aaa;
+}
+
+.card-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.card-info p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #888;
+}
